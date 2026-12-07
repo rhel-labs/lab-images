@@ -1,4 +1,4 @@
-ARG DISTRIBUTION_VERSION=v3.1.2
+ARG DISTRIBUTION_VERSION=v3.1.3
 
 FROM registry.access.redhat.com/hi/core-runtime:2.43-builder AS build
 
